@@ -1,0 +1,228 @@
+/* ========================================
+   CONFIGURAÇÕES GERAIS
+   ======================================== */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'Poppins', Arial, sans-serif;
+    background-color: #252525;
+    font-size: 1em;
+}
+
+
+/* ========================================
+   ELEMENTOS DE TEXTO
+   ======================================== */
+
+h1 {
+    color: #dbdbdb;
+    font-size: clamp(2em, 5vw, 2.5em);
+    text-align: center;
+}
+
+h2 {
+    color: #dbdbdb;
+    font-size: 1.8em;
+}
+
+h3 {
+    color: #dbdbdb;
+    font-size: 1.2em;
+}
+
+h4 {
+    color: #dbdbdb;
+    font-size: 1em;
+}
+
+p {
+    color: #dbdbdb;
+    font-size: 1em;
+    line-height: 1.6;
+}
+
+a {
+    color: #dbdbdb;
+    font-size: 1em;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #c00000;
+}
+
+
+/* ========================================
+   HEADER
+   ======================================== */
+
+header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    padding: 0.625em;
+    margin: 1.25em;
+
+    background-color: #700000;
+    border-radius: 1.25em;
+}
+
+
+/* ========================================
+   NAVEGAÇÃO
+   ======================================== */
+
+nav {
+    display: flex;
+    flex-direction: column;
+    gap: 0.625em;
+}
+
+
+/* ========================================
+   HERO
+   ======================================== */
+
+#hero {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    padding: 1.875em;
+    margin: 1.25em;
+}
+
+#hero img {
+    width: min(80vw, 25em);
+    aspect-ratio: 1;
+    object-fit: cover;
+
+    border-radius: 10%;
+    border: 0.1875em solid #252525;
+}
+
+
+/* ========================================
+   SEÇÕES
+   ======================================== */
+
+#sobre,
+#universos {
+    padding: 0.625em;
+    margin: 1.25em;
+    border-radius: 1.25em;
+}
+
+#sobre {
+    background-color: #700000;
+}
+
+#universos {
+    background-color: #700000;
+}
+
+
+/* ========================================
+   LISTA DE DRAGÕES
+   ======================================== */
+
+.lista-dragoes {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.25em;
+
+    padding: 0;
+    margin: 0;
+
+    list-style: none;
+}
+
+
+/* ========================================
+   CARDS DOS DRAGÕES
+   ======================================== */
+
+.card-dragao {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    padding: 1.25em;
+
+    background-color: #252525;
+    border-radius: 1.25em;
+}
+
+
+/* ========================================
+   IMAGENS DOS DRAGÕES
+   ======================================== */
+
+.card-dragao img {
+    width: min(80vw, 25em);
+    aspect-ratio: 1;
+    object-fit: cover;
+
+    border-radius: 10%;
+    border: 0.1875em solid #700000;
+
+    cursor: pointer;
+}
+
+
+/* ========================================
+   DESCRIÇÕES
+   ======================================== */
+
+.descricao {
+    text-align: center;
+    display: none;
+}
+
+.descricao.visivel {
+    display: block;
+}
+
+
+/* ========================================
+   RODAPÉ
+   ======================================== */
+
+footer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    padding: 0.625em;
+    margin: 1.25em;
+
+    background-color: #252525;
+    border-radius: 1.25em;
+}
+
+footer p {
+    color: #dbdbdb;
+}
+
+
+/* ========================================
+   TABLET E DESKTOP
+   ======================================== */
+
+@media (min-width: 768px) {
+
+    nav {
+        flex-direction: row;
+        justify-content: center;
+    }
+
+    .lista-dragoes {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+}
